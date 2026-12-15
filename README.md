@@ -122,3 +122,5 @@ Leander, Xenon 2, Gods and friends.
 
 Rochabian tested it on a real CD32, normal mode and PRELOADALL, before
 release.
+
+Mister_Grave & Rochabian
